@@ -65,14 +65,16 @@
 
 <main>
   <div class="wrap card">
-    <p class="meta"><strong>Effective date:</strong> December 14, 2026</p>
+    <p class="meta"><strong>Effective date:</strong> December 15, 2026</p>
 
     <p>This privacy policy explains how the <strong>Video Downloader</strong> Android app (the "App"), developed by
       <strong>SZ Labs</strong> ("we", "us"), handles information. By using the App you agree to this policy.</p>
 
     <div class="summary">
-      <strong>In short:</strong> the App has no accounts and no sign-in, and we do not run any server that collects your
-      data. Your links and downloaded videos stay on your phone. The App shows ads from <strong>Google AdMob</strong>,
+      <strong>In short:</strong> the App has no accounts of its own, and we do not run any server that collects your
+      data. Your links and downloaded videos stay on your phone. To download a private video you can choose to sign in
+      to that website (Facebook, Instagram, TikTok or X) on the website's own page; your password goes only to that
+      website, and the sign-in session is kept encrypted on your phone and is used only to download from that website. The App shows ads from <strong>Google AdMob</strong>,
       which collects some device information, such as the advertising ID, to show and measure ads. If the App crashes,
       <strong>Firebase Crashlytics</strong> sends a technical crash report so we can fix the problem.
     </div>
@@ -80,7 +82,8 @@
     <h2>1. Information we collect</h2>
     <p>We, SZ Labs, do <strong>not</strong> collect, store or sell any personal information. In particular:</p>
     <ul>
-      <li>We do not ask for your name, email address, phone number or any account details.</li>
+      <li>We do not ask for your name, email address or phone number, and the App has no account of its own. If you
+        choose to sign in to a video website, see section 4: that sign-in stays on your phone and is never sent to us.</li>
       <li>The video links you paste or share into the App are used only on your device to download that video. They
         are not sent to us.</li>
       <li>Downloaded videos are saved on your device, in the <em>Movies/VideosDownloader</em> folder, and are never
@@ -114,11 +117,36 @@
       <li>a random <strong>Firebase installation ID</strong> for this app installation (it is not your advertising ID and
         does not identify you personally).</li>
     </ul>
-    <p>Crash reports do not contain your video links, downloaded videos or any account information. They are used only
+    <p>Crash reports do not contain your video links, downloaded videos, passwords or sign-in sessions. They are used only
       to keep the App working and are kept for up to 90 days. Firebase handles this data under
       <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy and Security</a>.</p>
 
-    <h2>4. Your choices about ads</h2>
+    <h2>4. Optional sign-in for private videos</h2>
+    <p>Some videos on Facebook, Instagram, TikTok and X can only be seen by people who are signed in. When you paste
+      such a link, the App offers a <strong>Sign in</strong> button. Signing in is optional; public videos never need
+      it.</p>
+    <ul>
+      <li><strong>Your password goes only to the website.</strong> The sign-in page is the website's own page (for example
+        instagram.com), shown inside the App. The username, password and any verification codes you type there are
+        sent directly to that website. The App does not read, store or send them.</li>
+      <li><strong>What the App keeps.</strong> After you sign in, the App saves the website's <em>sign-in session</em>
+        (the cookies the website gives your browser to keep you signed in), so it can download private videos that your
+        account is allowed to watch. It does not collect your profile, contacts, messages or posts.</li>
+      <li><strong>Where it is kept.</strong> The session is stored only on your phone, encrypted with a key that is held
+        in the Android Keystore and cannot leave your device. It is excluded from phone backups. The sign-in page's own
+        copy of the cookies is deleted as soon as the session is saved.</li>
+      <li><strong>How it is used.</strong> The session is sent only to the same website, only when you download a video
+        from it. It is never sent to us, to Google AdMob, to Firebase Crashlytics or to anyone else. For TikTok, only
+        the cookies needed to stay signed in are used.</li>
+      <li><strong>Removing it.</strong> Open the App's <em>Accounts</em> screen and tap <em>Sign out</em> to delete a
+        saved session from your phone. Uninstalling the App or clearing its data also deletes all saved sessions. Signing
+        out in the App does not end other sessions of your account; you can manage those in the website's own security
+        settings.</li>
+    </ul>
+    <p>When you sign in, the website handles your sign-in under its own terms and privacy policy, as it would in any
+      browser.</p>
+
+    <h2>5. Your choices about ads</h2>
     <ul>
       <li><strong>Consent (EEA, UK, Switzerland and certain US states):</strong> where the law requires it, you will be
         asked in the App whether you agree to personalized ads, and you can change your choice later.</li>
@@ -129,12 +157,15 @@
     </ul>
     <p>If you opt out, you will still see ads, but they will be less relevant to you.</p>
 
-    <h2>5. Connections the App makes</h2>
+    <h2>6. Connections the App makes</h2>
     <table>
       <tr><th>Service</th><th>Why</th></tr>
       <tr><td>The video website you choose (for example YouTube, Facebook, Instagram, Snapchat, X / Twitter or TikTok)</td>
           <td>To fetch and download the video whose link you provided. That website receives the request like any normal
-            visit, including your IP address, under its own privacy policy.</td></tr>
+            visit, including your IP address, under its own privacy policy. If you signed in to that website (section
+            4), your saved sign-in session is sent to it with the request.</td></tr>
+      <tr><td>The sign-in page of Facebook, Instagram, TikTok or X</td>
+          <td>Only if you choose to sign in, to show that website's own sign-in page, as described in section 4.</td></tr>
       <tr><td>GitHub (github.com)</td>
           <td>To check for and download updates to the App's built-in download engine. No personal information is sent.</td></tr>
       <tr><td>Google AdMob</td>
@@ -143,7 +174,7 @@
           <td>To send a crash report if the App crashes, as described in section 3.</td></tr>
     </table>
 
-    <h2>6. Permissions the App uses</h2>
+    <h2>7. Permissions the App uses</h2>
     <table>
       <tr><th>Permission</th><th>Purpose</th></tr>
       <tr><td>Internet and network state</td><td>To download videos, check for engine updates and load ads.</td></tr>
@@ -154,43 +185,47 @@
     </table>
     <p>You can change or revoke these permissions at any time in your phone's settings.</p>
 
-    <h2>7. Data stored on your device</h2>
+    <h2>8. Data stored on your device</h2>
     <p>The App keeps a small amount of technical data on your device only, such as temporary download files and the
-      time it last checked for engine updates. Downloaded videos remain on your device until you delete them. You can
+      time it last checked for engine updates. If you signed in to a video website, the encrypted sign-in session for
+      that website is also kept on your device until you sign out (section 4). Downloaded videos remain on your device until you delete them. You can
       delete a video in the App (&#8942; &rarr; <em>Delete video</em>), which also removes it from your phone's media.
-      Uninstalling the App removes its own data; videos you downloaded remain in
+      Uninstalling the App removes its own data, including saved sign-in sessions; videos you downloaded remain in
       <em>Movies/VideosDownloader</em> until you delete them.</p>
 
-    <h2>8. Data sharing and selling</h2>
+    <h2>9. Data sharing and selling</h2>
     <p>We do not sell, rent or share your personal information, because we do not collect it. Information collected by
-      Google AdMob and Firebase Crashlytics is handled by Google as described in sections 2 and 3.</p>
+      Google AdMob and Firebase Crashlytics is handled by Google as described in sections 2 and 3. A sign-in session you
+      save is sent only to the website it belongs to, as described in section 4.</p>
 
-    <h2>9. Children's privacy</h2>
+    <h2>10. Children's privacy</h2>
     <p>The App is not directed at children under 13 (or the minimum age required in your country), and we do not
       knowingly collect personal information from children. If you believe a child has provided personal information
       through the App, please contact us and we will help.</p>
 
-    <h2>10. Security</h2>
+    <h2>11. Security</h2>
     <p>The App downloads videos over secure connections (HTTPS) where the website supports it, and verifies download-engine
-      updates before installing them. No method of transmission or storage is completely secure, but since we do not
+      updates before installing them. Saved sign-in sessions are encrypted with a key held in the Android Keystore, are
+      excluded from backups, and the temporary copy given to the download engine is deleted after each download. No method of transmission or storage is completely secure, but since we do not
       collect personal data, none is held by us.</p>
 
-    <h2>11. Your rights</h2>
+    <h2>12. Your rights</h2>
     <p>Depending on where you live (for example under the GDPR in Europe or privacy laws in some US states), you may
       have rights to access, correct, delete or object to the processing of your personal data, and to withdraw consent.
       Because SZ Labs does not hold your personal data, requests about advertising data are best made to Google using the
       links above. You can also contact us with any question.</p>
 
-    <h2>12. Content you download</h2>
-    <p>The App only downloads videos that are publicly available. You are responsible for respecting the rights of
+    <h2>13. Content you download</h2>
+    <p>The App downloads videos that are publicly available, or, if you sign in, videos that your own account is allowed
+      to watch. You are responsible for respecting the rights of
       content owners and the terms of the websites you download from, and for using downloaded videos only where
       permitted.</p>
 
-    <h2>13. Changes to this policy</h2>
+    <h2>14. Changes to this policy</h2>
     <p>We may update this policy from time to time. The new version will be posted on this page with a new effective
       date. Please check it periodically.</p>
 
-    <h2>14. Contact us</h2>
+    <h2>15. Contact us</h2>
     <p>If you have questions about this privacy policy or the App, contact:</p>
     <p><strong>SZ Labs</strong><br>
       Email: <a href="mailto:szlabs76@gmail.com">szlabs76@gmail.com</a></p>
